@@ -92,6 +92,7 @@ En Jimmy vs Covid, el jugador controla a un superviviente montado en una jeringu
 Space Invaders es un juego donde el jugador controla una nave espacial y debe eliminar a todos los invasores que se dirigen a la Tierra. Al final, el jugador debe derrotar a la nave del líder invasor. El juego se reinicia cuando el jugador muere o gana la partida.
 
 ### Escenas:
+
 - **Space Invaders Game**: Pantalla de juego con los siguientes elementos:
    - **Menú Principal**: Panel con un botón para iniciar el juego.
    - **Botones**: En la parte superior derecha, hay dos botones: uno para salir del juego y otro para abrir el menú de opciones. En la parte derecha, hay un botón para pausar el juego.
