@@ -1,103 +1,105 @@
 ## Main Menu
 
 ### Descripción:
-Pantalla de selección de mini juegos.
+Pantalla principal para la selección de minijuegos.
 
 ### Componentes:
 
-- **Botones**: Se muestran tres botones distintos, uno para abrir el panel de juegos, otro para el menú de opciones y otro para salir del juego.
-- **Panel de Juego**: Panel que muestra un marco con cuatro juegos y que en la parte superior izquierda tiene un botón para pasar de pagina con otros dos juegos. Esta segunda página tiene en el lado superior izquierdo un botón para volver a la página uno.
-- **Menú de Opciones**: Este es un menú de opciones genérico, que se encuentra en los distintos mini juegos implementados. Este consta de los siguientes elementos:
-  - **Panel de Opciones**: Marco que engloba las distintas opciones que tiene el juego.
-  - **Botón de salir**: En la parte superior izquierda se encuentra un botón para cerrar el menú de opciones.
+- **Botones**: Se presentan tres botones: uno para abrir el panel de juegos, otro para acceder al menú de opciones y otro para salir del juego.
+- **Panel de Juego**: Panel que muestra un conjunto de cuatro juegos con un botón en la parte superior derecha para pasar a una segunda página que contiene otros dos juegos. Esta segunda página también tiene un botón en la parte superior izquierda para volver a la primera página.
+- **Menú de Opciones**: Menú genérico de opciones presente en los distintos minijuegos. Consta de los siguientes elementos:
+  - **Panel de Opciones**: Marco que engloba las distintas configuraciones del juego.
+  - **Botón de Salir**: Botón en la parte superior izquierda para cerrar el menú de opciones.
   - **Opciones**:
-     1. **Volumen**: Barra que ajusta el volumen del juego. Cuando esta se pone al mínimo aparece una imagen de mute.
-     2. **Pantalla Completa**: Casilla que al marcar indica si quiere maximizar la pantalla del juego.
-     3. **Gráficos**: Menú desplegable que muestra las distintas opciones de gráficos para el juego. Las distintas opciones son `Low`, `Medium`, `High`, `Ultra`
+    1. **Volumen**: Barra deslizante para ajustar el volumen del juego. Al mínimo, aparece una imagen de silencio.
+    2. **Pantalla Completa**: Casilla de verificación para alternar el modo de pantalla completa.
+    3. **Gráficos**: Menú desplegable con opciones de calidad gráfica: `Low`, `Medium`, `High`, `Ultra`.
 
 ***
 
 ## Pong Glow
 
 ### Descripción:
-Pong es un juego clásico que simula un partido de ping-pong digital de neón. La pelota rebota entre las raquetas de dos jugadores hasta que uno de ellos falla, permitiendo que el otro gane un punto. El primer jugador en alcanzar 3 puntos gana la partida.
+Pong Glow es una versión moderna del clásico juego de ping-pong, con un estilo visual de neón. La pelota rebota entre las raquetas de dos jugadores hasta que uno falla, permitiendo que el otro gane un punto. El primer jugador en alcanzar 3 puntos gana la partida.
 
 ### Escenas:
 
-- **Pong Main Menu**: Escena que consta de una pantalla de menú principal con dos botones, uno para empezar a jugar y otro para salir a la pantalla de elección de mini juegos.
-- **Pong Game**: Escena en la que se encuentra el tablero con las raquetas y la pelota. En la pantalla también se puede ver un contador de puntos para jugador.
-- **Pong Game Over**: Escena en la que muestra un menú de fin del juego con dos botones, uno para reiniar la partida y otro para salir al menu principal.
+- **Pong Main Menu**: Pantalla principal con dos botones: uno para iniciar el juego y otro para regresar a la selección de minijuegos.
+- **Pong Game**: Pantalla de juego con el tablero, las raquetas y la pelota. Incluye un contador de puntos para cada jugador.
+- **Pong Game Over**: Pantalla de fin del juego con dos botones: uno para reiniciar la partida y otro para volver al menú principal.
 
 ***
 
 ## Flappy Bird
 
 ### Descripción:
-Flappy Bird es un juego donde el jugador controla a un pájaro que debe volar entre tuberías sin chocar con ellas. La partida termina cuando el pájaro choca con una tubería. Cuando este muere el juego se reiniciará.
+Flappy Bird es un juego donde el jugador controla a un pájaro que debe volar entre tuberías sin chocar con ellas. La partida termina cuando el pájaro colisiona con una tubería. Al morir, el juego se reinicia.
 
 ### Escenas:
-- **Flappy Bird Game**: Escena que consta de los siguientes elementos:
-    - **Menú Principal**: Menú que tiene un botón para iniciar el juego.
-    - **Botones**: Botones que se encuentran en la esquina superior izquierda para salir a la pantalla de selección de minijuegos y para abrir los ajustes.
+- **Flappy Bird Game**: Pantalla de juego con los siguientes elementos:
+    - **Menú Principal**: Menú con un botón para iniciar el juego.
+    - **Botones**: Botones en la esquina superior izquierda para salir a la selección de minijuegos y para abrir los ajustes.
 
 ***
 
 ## SnowBall War
 
 ### Descripción:
-SnowBall War es un juego para dos jugadores donde cada uno aparece en una esquina de la pantalla y debe lanzar bolas de nieve para acabar con el otro. Cada jugador tiene un número limitado de vidas (bastones de caramelo). Este juego tiene dos mapas distintos para divertirte con tus amigos o familiares.
+SnowBall War es un juego para dos jugadores donde cada uno aparece en una esquina de la pantalla y debe lanzar bolas de nieve para derrotar al otro. Cada jugador tiene un número limitado de vidas representadas por bastones de caramelo. Incluye dos mapas diferentes para jugar con amigos o familiares.
 
 ### Escenas:
- - **SnowBall War Main Menu**: Escena donde se muestra el menú principal del juego. Consta de los siguientes elemento:
-   - **Botones de niveles**: Dos botones para elegir entre el nivel 1 o el nivel 2. El objetivo de los niveles es el mismo solo que el mapa cambia.
-   - **Botón para salir**: Botón que te lleva a la pantalla de selección de mini juegos.
-   - **Botón para abrir el menú de ajustes**
-- **SnowBall War Level 1 | SnowBall War Level 2**: Pantalla de juego que consta de los siguientes componentes:
-   - **Vidas**: En cada esquina superior se encuentran representadas las vidas del jugador con bastoncillos de caramelos.
-   - **Menú de Fin de Juego**: Panel que se activa cuando uno de los dos jugadores gana. Tiene dos botones, uno para reiniciar el nivel y otro para salir al menú principal del juego.
+- **SnowBall War Main Menu**: Menú principal del juego con los siguientes elementos:
+   - **Botones de Niveles**: Dos botones para elegir entre el nivel 1 y el nivel 2. El objetivo es el mismo, pero el mapa cambia.
+   - **Botón para Salir**: Botón para regresar a la selección de minijuegos.
+   - **Botón para Abrir el Menú de Ajustes**
+- **SnowBall War Level 1 | SnowBall War Level 2**: Pantalla de juego con los siguientes componentes:
+   - **Vidas**: Las vidas de cada jugador están representadas por bastones de caramelo en las esquinas superiores.
+   - **Menú de Fin de Juego**: Panel que se activa cuando uno de los jugadores gana. Tiene dos botones: uno para reiniciar el nivel y otro para regresar al menú principal.
 
 ***
 
 ## Jimmy vs Covid
 
 ### Descripción:
-En Jimmy vs Covid, el jugador controla a un superviviente montado en una jeringuilla espacial. El objetivo es escapar del planeta evitando los virus que intentan infectarlo.
+En Jimmy vs Covid, el jugador controla a un superviviente montado en una jeringuilla espacial, cuyo objetivo es escapar del planeta evitando los virus.
 
 ### Escenas:
- - **Jimmy vs Covid Main Menu**: Escena de menú principal que consta de los siguientes elementos:
-    - **Botón para jugar**: Este botón te redirige a la escena de juego.
-    - **Botón para salir del juego**: Este botón te envía a la pantalla de selección de mini juegos.
-    - **Botón para abrir el menú de Opciones**
-- **Jimmy vs Covid Game**: Escena de juego que consta de los siguientes componentes:
-    - **Contador**: Este contador representa los puntos que llevas en la partida, va sumando de uno en uno cada segundo.
-    -** Menú de muerte**: Panel que se activa al morir y consta de dos botones, uno para reiniciar el juego y otro para salir al menú principal del juego.
+- **Jimmy vs Covid Main Menu**: Menú principal con los siguientes elementos:
+    - **Botón para Jugar**: Botón que redirige a la escena de juego.
+    - **Botón para Salir del Juego**: Botón para regresar a la selección de minijuegos.
+    - **Botón para Abrir el Menú de Opciones**
+- **Jimmy vs Covid Game**: Pantalla de juego con los siguientes componentes:
+    - **Contador**: Contador que representa los puntos acumulados, aumentando uno cada segundo.
+    - **Menú de Muerte**: Panel que se activa al morir, con dos botones: uno para reiniciar el juego y otro para regresar al menú principal.
 
 ***
 
 ## Space Invaders
 
 ### Descripción:
-Space Invaders es un juego donde el jugador controla una nave espacial y debe eliminar a todos los invasores que se dirigen a la Tierra. Al final, el jugador debe derrotar a la nave del líder invasor. Si el jugador muere o gana la partida el juego se reinicia.
+Space Invaders es un juego donde el jugador controla una nave espacial y debe eliminar a todos los invasores que se dirigen a la Tierra. Al final, el jugador debe derrotar a la nave del líder invasor. El juego se reinicia cuando el jugador muere o gana la partida.
 
 ### Escenas:
-- **Space Invaders Game**: Esta escena consta de los siguientes elementos:
-   - **Menu principal**: Panel que tiene un botón para iniciar el juego.
-   - **Botones**: En la parte superio encuentras dos botones a la derecha, uno para salir del juego y otro para abrir el menú de opciones. En la parte derecha hay uno para pausar el juego.
-   - **Panel de Pausa**: Panel que se activa al pausar el juego y que tiene un boton para continuar.
+- **Space Invaders Game**: Pantalla de juego con los siguientes elementos:
+   - **Menú Principal**: Panel con un botón para iniciar el juego.
+   - **Botones**: En la parte superior derecha, hay dos botones: uno para salir del juego y otro para abrir el menú de opciones. En la parte derecha, hay un botón para pausar el juego.
+   - **Panel de Pausa**: Panel que se activa al pausar el juego, con un botón para continuar.
+
+***
 
 ## Foxy Bros
 
 ### Descripción:
-Foxy Bros es un juego al estilo de Mario Bros. El objetivo varía según el nivel: llegar al final del mapa, recolectar todas las cerezas, eliminar a todos los enemigos o llegar al final del mapa en un contrarreloj.
+Foxy Bros es un juego al estilo de Mario Bros, con distintos objetivos según el nivel: llegar al final del mapa, recolectar todas las cerezas, eliminar a todos los enemigos o llegar al final del mapa contra el reloj.
 
 ### Escenas:
 
-> Todas las escenas tienen una representación de las vidas del personaje en la esquina superior izquierda, y según el modo de juego en la esquina superior derecha podrás encontrar el objetivo, ya sea la cantidad de cerezas que quedan por recoger, enemigos por matar o tiempo disponible para llegar al final. También tienen un menú tanto de muerte como de fin del juego si consigues el objetivo, con dos botones, uno para reiniciar el nivel y otro para salir al menú principal del juego.
+> Todas las escenas tienen una representación de las vidas del personaje en la esquina superior izquierda. Según el modo de juego, en la esquina superior derecha se muestra el objetivo: cantidad de cerezas restantes, enemigos por derrotar o tiempo disponible para llegar al final. También incluyen un menú de muerte o de fin del juego, con dos botones: uno para reiniciar el nivel y otro para regresar al menú principal.
 
-- **Foxy Bros Main Menu**: Menú principal que consta de los siguientes componentes:
-   - **Botones de niveles**: Cuatro botones que te enviarán a cada uno de los distintos niveles.
-   - **Botón de salir y de ajustes**: En la esquina superior izquierda encontrarás dos botones, uno para salir  la pantalla de selección de mini juegos y otro para abrir el menú de opciones.
+- **Foxy Bros Main Menu**: Menú principal con los siguientes componentes:
+   - **Botones de Niveles**: Cuatro botones que redirigen a cada uno de los distintos niveles.
+   - **Botón de Salir y de Ajustes**: En la esquina superior izquierda hay dos botones: uno para salir a la selección de minijuegos y otro para abrir el menú de opciones.
 - **Level 1 Foxy Bros**: Escena de juego cuyo objetivo es llegar al final del mapa sin perder todas las vidas.
-- **Coins Level 1 Foxy Bros**: Escena de juego cuyo objetivo consiste en recoger todas las cerezas sin perder las vidas disponibles.
-- **Enemies Level 1 Foxy Bros**: Escena de juego cuyo objetivo es matar a todos los enemigos del mapa sin perder todas las vidas.
-- **Times Level 1 Foxy Bros**: Escena de juego cuyo objetivo s llegar al final de mapa con un limite de tiempo.
+- **Coins Level 1 Foxy Bros**: Escena de juego cuyo objetivo es recolectar todas las cerezas sin perder las vidas disponibles.
+- **Enemies Level 1 Foxy Bros**: Escena de juego cuyo objetivo es eliminar a todos los enemigos del mapa sin perder todas las vidas.
+- **Times Level 1 Foxy Bros**: Escena de juego cuyo objetivo es llegar al final del mapa dentro del límite de tiempo.
