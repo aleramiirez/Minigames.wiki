@@ -14,12 +14,12 @@ Cada minijuego tiene su propio conjunto de características y menús. Además, e
 ## Índice
 
 1. [Minijuegos](#minijuegos)
-   - [Pong](#pong)
-   - [Flappy Bird](#flappy-bird)
-   - [SnowBall War](#snowball-war)
-   - [Jimmy vs Covid](#jimmy-vs-covid)
-   - [Space Invaders](#space-invaders)
-   - [Foxy Bros](#foxy-bros)
+   - [Pong](./videojuegos/pong.md)
+   - [Flappy Bird](./videojuegos/flappy-bird.md)
+   - [SnowBall War](./videojuegos/snowball-war.md)
+   - [Jimmy vs Covid](./videojuegos/jimmy-vs-covid.md)
+   - [Space Invaders](./videojuegos/space-invaders.md)
+   - [Foxy Bros](./videojuegos/foxy-bros.md)
 2. [Estructura del Proyecto](#estructura-del-proyecto)
 3. [Base de Datos](#base-de-datos)
 4. [Contribución](#contribución)
