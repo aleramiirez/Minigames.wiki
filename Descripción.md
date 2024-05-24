@@ -13,7 +13,9 @@ Este proyecto de Trabajo de Fin de Grado (TFG) es una recopilación de varios mi
 
 Cada minijuego tiene su propio conjunto de características y menús. Además, el proyecto está conectado a una base de datos para almacenar las puntuaciones máximas de ciertos juegos.
 
-## Índice
+<div align="center">
+<h2>Índice</h2>
+</div>
 
 1. [Minijuegos](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos)
    - [Main Menu](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#main-menu)
