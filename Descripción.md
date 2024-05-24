@@ -14,12 +14,12 @@ Cada minijuego tiene su propio conjunto de características y menús. Además, e
 ## Índice
 
 1. [Minijuegos](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos)
-   - [Pong](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#PongGlow)
-   - [Flappy Bird](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#FlappyBird)
-   - [SnowBall War](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#SnowBallWar)
-   - [Jimmy vs Covid](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#JimmyvsCovid)
-   - [Space Invaders](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#SpaceInvaders)
-   - [Foxy Bros](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#FoxyBros)
+   - [Pong](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#pong-glow)
+   - [Flappy Bird](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#flappy-bird)
+   - [SnowBall War](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#snowball-war)
+   - [Jimmy vs Covid](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#jimmy-vs-covid)
+   - [Space Invaders](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#space-invaders)
+   - [Foxy Bros](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#foxy-bros)
 2. [Estructura del Proyecto](#estructura-del-proyecto)
 3. [Base de Datos](#base-de-datos)
 4. [Contribución](#contribución)
