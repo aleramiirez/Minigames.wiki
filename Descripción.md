@@ -14,6 +14,7 @@ Cada minijuego tiene su propio conjunto de características y menús. Además, e
 ## Índice
 
 1. [Minijuegos](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos)
+   - [Main Menu](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#main-menu)
    - [Pong](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#pong-glow)
    - [Flappy Bird](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#flappy-bird)
    - [SnowBall War](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#snowball-war)
