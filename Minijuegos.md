@@ -27,7 +27,6 @@ Pong es un juego clásico que simula un partido de ping-pong digital de neón. L
 - **Pong Main Menu**: Escena que consta de una pantalla de menú principal con dos botones, uno para empezar a jugar y otro para salir a la pantalla de elección de mini juegos.
 - **Pong Game**: Escena en la que se encuentra el tablero con las raquetas y la pelota. En la pantalla también se puede ver un contador de puntos para jugador.
 - **Pong Game Over**: Escena en la que muestra un menú de fin del juego con dos botones, uno para reiniar la partida y otro para salir al menu principal.
-- [**Menu de Opciones**](#componentes)
 
 ***
 
@@ -40,7 +39,6 @@ Flappy Bird es un juego donde el jugador controla a un pájaro que debe volar en
 - **Flappy Bird Game**: Escena que consta de los siguientes elementos:
     - **Menú Principal**: Menú que tiene un botón para iniciar el juego.
     - **Botones**: Botones que se encuentran en la esquina superior izquierda para salir a la pantalla de selección de minijuegos y para abrir los ajustes.
-    - [**Menu de Opciones**](#componentes)
 
 ***
 
@@ -53,4 +51,7 @@ SnowBall War es un juego para dos jugadores donde cada uno aparece en una esquin
  - **SnowBall War Main Menu**: Escena donde se muestra el menú principal del juego. Consta de los siguientes elemento:
    - **Botones de niveles**: Dos botones para elegir entre el nivel 1 o el nivel 2. El objetivo de los niveles es el mismo solo que el mapa cambia.
    - **Botón para salir**: Botón que te lleva a la pantalla de selección de mini juegos.
-   - [**Menu de Opciones**](#componentes)
+   - **Botón para abrir el menú de ajustes**
+- **SnowBall War Level 1 | SnowBall War Level 2**: Pantalla de juego que consta de los siguientes componentes:
+   - **Vidas**: En cada esquina superior se encuentran representadas las vidas del jugador con bastoncillos de caramelos.
+   - **Menú de Fin de Juego**: Panel que se activa cuando uno de los dos jugadores gana. Tiene dos botones, uno para reiniciar el nivel y otro para salir al menú principal del juego.
