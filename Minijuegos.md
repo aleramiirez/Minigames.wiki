@@ -1,3 +1,20 @@
+## Main Menu
+
+### Descripción:
+Pantalla de selección de mini juegos
+
+### Componentes:
+
+- **Botones**: Se muestran tres botones distintos, uno para abrir el panel de juegos, otro para el menú de opciones y otro para salir del juego.
+- **Panel de Juego**: Panel que muestra un marco con cuatro juegos y que en la parte superior izquierda tiene un botón para pasar de pagina con otros dos juegos. Esta segunda página tiene en el lado superior izquierdo un botón para volver a la página uno.
+- **Menú de Opciones**: Este es un menú de opciones genérico, que se encuentra en los distintos mini juegos implementados. Este consta de los siguientes elementos:
+  - **Panel de Opciones**: Marco que engloba las distintas opciones que tiene el juego.
+  - **Botón de salir**: En la parte superior izquierda se encuentra un botón para cerrar el menú de opciones.
+  - **Opciones**:
+     1. **Volumen**: Barra que ajusta el volumen del juego. Cuando esta se pone al mínimo aparece una imagen de mute.
+     2. **Pantalla Completa**: Casilla que al marcar indica si quiere maximizar la pantalla del juego.
+     3. **Gráficos**: Menú desplegable que muestra las distintas opciones de gráficos para el juego. Las distintas opciones son `Low`, `Medium`, `High`, `Ultra`
+
 ## Pong Glow
 
 ### Descripción:
@@ -8,7 +25,7 @@ Pong es un juego clásico que simula un partido de ping-pong digital de neón. L
 - **Pong Main Menu**: Escena que consta de una pantalla de menú principal con dos botones, uno para empezar a jugar y otro para salir a la pantalla de elección de mini juegos.
 - **Pong Game**: Escena en la que se encuentra el tablero con las raquetas y la pelota. En la pantalla también se puede ver un contador de puntos para jugador.
 - **Pong Game Over**: Escena en la que muestra un menú de fin del juego con dos botones, uno para reiniar la partida y otro para salir al menu principal.
-
+- **Menu de Opciones**
 ## Flappy Bird
 
 ### Descripción:
@@ -18,4 +35,5 @@ Flappy Bird es un juego donde el jugador controla a un pájaro que debe volar en
 - **Flappy Bird Game**: Escena que consta de los siguientes elementos:
     - **Menú Principal**: Menú que tiene un botón para iniciar el juego.
     - **Botones**: Botones que se encuentran en la esquina superior izquierda para salir a la pantalla de selección de minijuegos y para abrir los ajustes.
+    - **Menu de Opciones**
 
