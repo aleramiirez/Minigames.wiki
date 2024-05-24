@@ -1,4 +1,6 @@
-## Descripción del Proyecto
+<div align="center">
+<h2>Descripción del Proyecto</h2>
+</div>
 
 Este proyecto de Trabajo de Fin de Grado (TFG) es una recopilación de varios minijuegos desarrollados en Unity. La pantalla principal del juego permite al usuario elegir entre los siguientes minijuegos:
 
