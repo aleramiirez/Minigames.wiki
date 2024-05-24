@@ -13,7 +13,7 @@ Cada minijuego tiene su propio conjunto de características y menús. Además, e
 
 ## Índice
 
-1. [Minijuegos](#minijuegos)
+1. [Minijuegos](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos)
    - [Pong](./videojuegos/pong.md)
    - [Flappy Bird](./videojuegos/flappy-bird.md)
    - [SnowBall War](./videojuegos/snowball-war.md)
