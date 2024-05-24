@@ -56,6 +56,8 @@ SnowBall War es un juego para dos jugadores donde cada uno aparece en una esquin
    - **Vidas**: En cada esquina superior se encuentran representadas las vidas del jugador con bastoncillos de caramelos.
    - **Menú de Fin de Juego**: Panel que se activa cuando uno de los dos jugadores gana. Tiene dos botones, uno para reiniciar el nivel y otro para salir al menú principal del juego.
 
+***
+
 ## Jimmy vs Covid
 
 ### Descripción:
@@ -70,4 +72,15 @@ En Jimmy vs Covid, el jugador controla a un superviviente montado en una jeringu
     - **Contador**: Este contador representa los puntos que llevas en la partida, va sumando de uno en uno cada segundo.
     -** Menú de muerte**: Panel que se activa al morir y consta de dos botones, uno para reiniciar el juego y otro para salir al menú principal del juego.
 
+***
+
 ## Space Invaders
+
+### Descripción:
+Space Invaders es un juego donde el jugador controla una nave espacial y debe eliminar a todos los invasores que se dirigen a la Tierra. Al final, el jugador debe derrotar a la nave del líder invasor. Si el jugador muere o gana la partida el juego se reinicia.
+
+### Escenas:
+- **Space Invaders Game**: Esta escena consta de los siguientes elementos:
+   - **Menu principal**: Panel que tiene un botón para iniciar el juego.
+   - **Botones**: En la parte superio encuentras dos botones a la derecha, uno para salir del juego y otro para abrir el menú de opciones. En la parte derecha hay uno para pausar el juego.
+   - **Panel de Pausa**: Panel que se activa al pausar el juego y que tiene un boton para continuar.
