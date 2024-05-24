@@ -99,3 +99,5 @@ Foxy Bros es un juego al estilo de Mario Bros. El objetivo varía según el nive
    - **Botón de salir y de ajustes**: En la esquina superior izquierda encontrarás dos botones, uno para salir  la pantalla de selección de mini juegos y otro para abrir el menú de opciones.
 - **Level 1 Foxy Bros**: Escena de juego cuyo objetivo es llegar al final del mapa sin perder todas las vidas.
 - **Coins Level 1 Foxy Bros**: Escena de juego cuyo objetivo consiste en recoger todas las cerezas sin perder las vidas disponibles.
+- **Enemies Level 1 Foxy Bros**: Escena de juego cuyo objetivo es matar a todos los enemigos del mapa sin perder todas las vidas.
+- **Times Level 1 Foxy Bros**: Escena de juego cuyo objetivo s llegar al final de mapa con un limite de tiempo.
