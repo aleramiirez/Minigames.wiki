@@ -55,3 +55,19 @@ SnowBall War es un juego para dos jugadores donde cada uno aparece en una esquin
 - **SnowBall War Level 1 | SnowBall War Level 2**: Pantalla de juego que consta de los siguientes componentes:
    - **Vidas**: En cada esquina superior se encuentran representadas las vidas del jugador con bastoncillos de caramelos.
    - **Menú de Fin de Juego**: Panel que se activa cuando uno de los dos jugadores gana. Tiene dos botones, uno para reiniciar el nivel y otro para salir al menú principal del juego.
+
+## Jimmy vs Covid
+
+### Descripción:
+En Jimmy vs Covid, el jugador controla a un superviviente montado en una jeringuilla espacial. El objetivo es escapar del planeta evitando los virus que intentan infectarlo.
+
+### Escenas:
+ - **Jimmy vs Covid Main Menu**: Escena de menú principal que consta de los siguientes elementos:
+    - **Botón para jugar**: Este botón te redirige a la escena de juego.
+    - **Botón para salir del juego**: Este botón te envía a la pantalla de selección de mini juegos.
+    - **Botón para abrir el menú de Opciones**
+- **Jimmy vs Covid Game**: Escena de juego que consta de los siguientes componentes:
+    - **Contador**: Este contador representa los puntos que llevas en la partida, va sumando de uno en uno cada segundo.
+    -** Menú de muerte**: Panel que se activa al morir y consta de dos botones, uno para reiniciar el juego y otro para salir al menú principal del juego.
+
+## Space Invaders
