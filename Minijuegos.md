@@ -84,3 +84,11 @@ Space Invaders es un juego donde el jugador controla una nave espacial y debe el
    - **Menu principal**: Panel que tiene un botón para iniciar el juego.
    - **Botones**: En la parte superio encuentras dos botones a la derecha, uno para salir del juego y otro para abrir el menú de opciones. En la parte derecha hay uno para pausar el juego.
    - **Panel de Pausa**: Panel que se activa al pausar el juego y que tiene un boton para continuar.
+
+## Foxy Bros
+
+### Descripción:
+Foxy Bros es un juego al estilo de Mario Bros. El objetivo varía según el nivel: llegar al final del mapa, recolectar todas las cerezas, eliminar a todos los enemigos o llegar al final del mapa en un contrarreloj.
+
+### Escenas:
+- **Foxy Bros Main Menu**
