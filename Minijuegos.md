@@ -1,7 +1,7 @@
 ## Main Menu
 
 ### Descripción:
-Pantalla de selección de mini juegos
+Pantalla de selección de mini juegos.
 
 ### Componentes:
 
