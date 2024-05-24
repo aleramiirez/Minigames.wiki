@@ -91,4 +91,11 @@ Space Invaders es un juego donde el jugador controla una nave espacial y debe el
 Foxy Bros es un juego al estilo de Mario Bros. El objetivo varía según el nivel: llegar al final del mapa, recolectar todas las cerezas, eliminar a todos los enemigos o llegar al final del mapa en un contrarreloj.
 
 ### Escenas:
-- **Foxy Bros Main Menu**
+
+> Todas las escenas tienen una representación de las vidas del personaje en la esquina superior izquierda, y según el modo de juego en la esquina superior derecha podrás encontrar el objetivo, ya sea la cantidad de cerezas que quedan por recoger, enemigos por matar o tiempo disponible para llegar al final. También tienen un menú tanto de muerte como de fin del juego si consigues el objetivo, con dos botones, uno para reiniciar el nivel y otro para salir al menú principal del juego.
+
+- **Foxy Bros Main Menu**: Menú principal que consta de los siguientes componentes:
+   - **Botones de niveles**: Cuatro botones que te enviarán a cada uno de los distintos niveles.
+   - **Botón de salir y de ajustes**: En la esquina superior izquierda encontrarás dos botones, uno para salir  la pantalla de selección de mini juegos y otro para abrir el menú de opciones.
+- **Level 1 Foxy Bros**: Escena de juego cuyo objetivo es llegar al final del mapa sin perder todas las vidas.
+- **Coins Level 1 Foxy Bros**: Escena de juego cuyo objetivo consiste en recoger todas las cerezas sin perder las vidas disponibles.
