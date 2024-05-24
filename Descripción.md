@@ -14,7 +14,7 @@ Cada minijuego tiene su propio conjunto de características y menús. Además, e
 ## Índice
 
 1. [Minijuegos](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos)
-   - [Pong](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#Pong)
+   - [Pong](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#PongGlow)
    - [Flappy Bird](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#FlappyBird)
    - [SnowBall War](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#SnowBallWar)
    - [Jimmy vs Covid](https://github.com/aleramiirez/MiniJuegos/wiki/Minijuegos#JimmyvsCovid)
