@@ -15,6 +15,8 @@ Pantalla de selección de mini juegos
      2. **Pantalla Completa**: Casilla que al marcar indica si quiere maximizar la pantalla del juego.
      3. **Gráficos**: Menú desplegable que muestra las distintas opciones de gráficos para el juego. Las distintas opciones son `Low`, `Medium`, `High`, `Ultra`
 
+***
+
 ## Pong Glow
 
 ### Descripción:
@@ -26,6 +28,9 @@ Pong es un juego clásico que simula un partido de ping-pong digital de neón. L
 - **Pong Game**: Escena en la que se encuentra el tablero con las raquetas y la pelota. En la pantalla también se puede ver un contador de puntos para jugador.
 - **Pong Game Over**: Escena en la que muestra un menú de fin del juego con dos botones, uno para reiniar la partida y otro para salir al menu principal.
 - **Menu de Opciones**
+
+***
+
 ## Flappy Bird
 
 ### Descripción:
@@ -37,3 +42,15 @@ Flappy Bird es un juego donde el jugador controla a un pájaro que debe volar en
     - **Botones**: Botones que se encuentran en la esquina superior izquierda para salir a la pantalla de selección de minijuegos y para abrir los ajustes.
     - **Menu de Opciones**
 
+***
+
+## SnowBall War
+
+### Descripción:
+SnowBall War es un juego para dos jugadores donde cada uno aparece en una esquina de la pantalla y debe lanzar bolas de nieve para acabar con el otro. Cada jugador tiene un número limitado de vidas (bastones de caramelo). Este juego tiene dos mapas distintos para divertirte con tus amigos o familiares.
+
+### Escenas:
+ - **SnowBall War Main Menu**: Escena donde se muestra el menú principal del juego. Consta de los siguientes elemento:
+   - **Botones de niveles**: Dos botones para elegir entre el nivel 1 o el nivel 2. El objetivo de los niveles es el mismo solo que el mapa cambia.
+   - **Botón para salir**: Botón que te lleva a la pantalla de selección de mini juegos.
+   - [**Menu de Opciones**](#componentes)
