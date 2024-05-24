@@ -1,4 +1,6 @@
-## Main Menu
+<div align="center">
+<h2>Main Menu</h2>
+</div>
 
 ### Descripción:
 Pantalla principal para la selección de minijuegos.
@@ -17,7 +19,9 @@ Pantalla principal para la selección de minijuegos.
 
 ***
 
-## Pong Glow
+<div align="center">
+<h2>Pong Glow</h2>
+</div>
 
 ### Descripción:
 Pong Glow es una versión moderna del clásico juego de ping-pong, con un estilo visual de neón. La pelota rebota entre las raquetas de dos jugadores hasta que uno falla, permitiendo que el otro gane un punto. El primer jugador en alcanzar 3 puntos gana la partida.
@@ -30,7 +34,9 @@ Pong Glow es una versión moderna del clásico juego de ping-pong, con un estilo
 
 ***
 
-## Flappy Bird
+<div align="center">
+<h2>Flappy Bird</h2>
+</div>
 
 ### Descripción:
 Flappy Bird es un juego donde el jugador controla a un pájaro que debe volar entre tuberías sin chocar con ellas. La partida termina cuando el pájaro colisiona con una tubería. Al morir, el juego se reinicia.
@@ -42,7 +48,9 @@ Flappy Bird es un juego donde el jugador controla a un pájaro que debe volar en
 
 ***
 
-## SnowBall War
+<div align="center">
+<h2>SnowBall War</h2>
+</div>
 
 ### Descripción:
 SnowBall War es un juego para dos jugadores donde cada uno aparece en una esquina de la pantalla y debe lanzar bolas de nieve para derrotar al otro. Cada jugador tiene un número limitado de vidas representadas por bastones de caramelo. Incluye dos mapas diferentes para jugar con amigos o familiares.
@@ -58,7 +66,9 @@ SnowBall War es un juego para dos jugadores donde cada uno aparece en una esquin
 
 ***
 
-## Jimmy vs Covid
+<div align="center">
+<h2>Jimmy vs Covid/h2>
+</div>
 
 ### Descripción:
 En Jimmy vs Covid, el jugador controla a un superviviente montado en una jeringuilla espacial, cuyo objetivo es escapar del planeta evitando los virus.
@@ -74,7 +84,9 @@ En Jimmy vs Covid, el jugador controla a un superviviente montado en una jeringu
 
 ***
 
-## Space Invaders
+<div align="center">
+<h2>Space Invaders</h2>
+</div>
 
 ### Descripción:
 Space Invaders es un juego donde el jugador controla una nave espacial y debe eliminar a todos los invasores que se dirigen a la Tierra. Al final, el jugador debe derrotar a la nave del líder invasor. El juego se reinicia cuando el jugador muere o gana la partida.
@@ -87,7 +99,9 @@ Space Invaders es un juego donde el jugador controla una nave espacial y debe el
 
 ***
 
-## Foxy Bros
+<div align="center">
+<h2>Foxy Bros</h2>
+</div>
 
 ### Descripción:
 Foxy Bros es un juego al estilo de Mario Bros, con distintos objetivos según el nivel: llegar al final del mapa, recolectar todas las cerezas, eliminar a todos los enemigos o llegar al final del mapa contra el reloj.
