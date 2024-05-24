@@ -1,4 +1,4 @@
-## Plataforma de Minijuegos
+## - Plataforma de Minijuegos
 
 Este proyecto consiste en una pantalla de minijuegos desarrollada en Unity que permite a los jugadores elegir entre una variedad de juegos clásicos y originales. Los minijuegos incluidos son: Pong, Flappy Bird, SnowBall War, Jimmy vs Covid, Space Invaders y Foxy Bros. Cada juego tiene sus propias mecánicas, objetivos y pantallas específicas. El proyecto también incluye una base de datos para registrar las puntuaciones máximas de ciertos juegos. Este proyecto esta desarrollado en Unity con C#.
 
