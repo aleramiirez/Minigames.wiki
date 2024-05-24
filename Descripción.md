@@ -13,15 +13,14 @@ Cada minijuego tiene su propio conjunto de características y menús. Además, e
 
 ## Índice
 
-1. [Instalación](#instalación)
-2. [Minijuegos](#minijuegos)
+1. [Minijuegos](#minijuegos)
    - [Pong](#pong)
    - [Flappy Bird](#flappy-bird)
    - [SnowBall War](#snowball-war)
    - [Jimmy vs Covid](#jimmy-vs-covid)
    - [Space Invaders](#space-invaders)
    - [Foxy Bros](#foxy-bros)
-3. [Estructura del Proyecto](#estructura-del-proyecto)
-4. [Base de Datos](#base-de-datos)
-5. [Contribución](#contribución)
-6. [Licencia](#licencia)
+2. [Estructura del Proyecto](#estructura-del-proyecto)
+3. [Base de Datos](#base-de-datos)
+4. [Contribución](#contribución)
+5. [Licencia](#licencia)
