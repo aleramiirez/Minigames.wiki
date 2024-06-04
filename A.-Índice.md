@@ -37,4 +37,5 @@
    - [Diagrama de Casos de Prueba](https://github.com/aleramiirez/MiniJuegos/wiki/H.-Diagramas#diagrama-de-casos-de-prueba)
 8. [Contribución](https://github.com/aleramiirez/MiniJuegos/wiki/I.-Contribución)
 9. [Agradecimientos](https://github.com/aleramiirez/Minigames/wiki/J.-Agradecimientos)
-10. [Contacto](https://github.com/aleramiirez/Minigames/wiki/K.-Contacto)
+10. [Licencia](https://github.com/aleramiirez/Minigames/wiki/K.-Licencia)
+11. [Contacto](https://github.com/aleramiirez/Minigames/wiki/L.-Contacto)
